@@ -1,7 +1,7 @@
 <h1>REPOSITORIJ</h1>
 
 <h2>Opis projekta</h2>
-<p>To je moj prvi repositorij na GITHUB-u. Učim se uporabljati GITHUB.<br> To je moj prvi korak v raziskovanju GITHUB-a.</p>
+<p>To je moj prvi repositorij na GITHUB-u 😁. Učim se uporabljati GITHUB.<br> To je moj prvi korak v raziskovanju GITHUB-a 🙌.</p>
 
 <br>
 
@@ -11,4 +11,4 @@
 <br>
 
 <h2>Zabavno dejstvo o meni</h2>
-<p>Že od malega zelo dobro znam angleško. <br> Znam narediti zelo dober toast.</p>
+<p>Že od malega zelo dobro znam angleško. <br> Znam narediti zelo dober toast 👌.</p>
